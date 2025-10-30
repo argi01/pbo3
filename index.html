@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas3</title>
+</head>
+<body>
+<script>
+    //sebelum ES6
+function person(name) {
+    this.name = name;
+    this.greet = function() {
+        console.log('Hello, my name is ' + this.name);
+    };
+}
+
+const alice = new person ('Alice');
+alice.greet(); // Output: Hello, my name is Alice
+
+//Setelah ES6
+class orang {
+    constructor(nama) {
+        this.nama = nama;
+    }
+
+    greet() {
+        console.log('Hello, my name is ' + this.nama);
+    }
+}
+
+const barry = new orang('Barry');
+barry.greet(); // Output: Hello, my name is Barry
+</script>
+</body>
+</html>
